@@ -1,0 +1,148 @@
+{
+  "batch_id": "exemple_fictif",
+  "source_input": {
+    "type": "audio_transcript",
+    "raw_text": "EXEMPLE FICTIF tiré du blueprint, chiffres inventés, ne jamais publier. On a audité le pipeline d'un SaaS B2B à 40k€ MRR hier. 18 démos bookées la semaine dernière, 0 closing. Cause réelle : aucun process de relance structuré, premier appel de rappel 6 jours après la démo. On a installé une séquence de 4 touches en 48h, 2 signatures récupérées en 24h.",
+    "context_tag": "closing_process"
+  },
+  "content_package": {
+    "editorial_thesis": "Le problème de conversion d'un SaaS vient rarement du produit. Il vient de la latence de relance après la démo.",
+    "selected_angle": "Système & Process",
+    "assets": {
+      "linkedin_post": {
+        "character_count": 708,
+        "hook": "18 démos tenues la semaine dernière. 0 contrat signé.\n\nCe n'était ni le produit, ni le prix.",
+        "body": "Audit de pipeline mardi, sur un SaaS B2B à 40k€ de MRR.\n\nLe fondateur voulait baisser ses tarifs.\n\nLe CRM disait autre chose.\nPremière relance après la démo : 6 jours en moyenne.\n\nOn a posé un protocole de 4 touches en 48 heures :\n• H+2 : récapitulatif en 3 points par email.\n• H+24 : l'enregistrement de la démo, calé sur l'objection.\n• H+36 : un message direct au décideur.\n• H+48 : un appel pour caler les conditions.\n\nRésultat sur les dossiers dormants : 2 signatures en 24 heures.\nSans un euro de plus en acquisition.",
+        "call_to_action": "Votre prix n'est pas le problème. Vos relances le sont.\nLe protocole complet en message privé."
+      },
+      "linkedin_carousel": {
+        "title": "Protocole de relance post-démo",
+        "total_slides": 6,
+        "slides": [
+          {
+            "slide_number": 1,
+            "badge": "Audit NextClose",
+            "headline": "18 démos.\n0 signature.",
+            "subheadline": "Comment 6 jours de latence ont vidé le pipeline d'un SaaS à 40k€ de MRR."
+          },
+          {
+            "slide_number": 2,
+            "badge": "Le constat",
+            "headline": "Le prix n'était pas le problème.",
+            "subheadline": "La première relance partait 6 jours après la démo. Le prospect avait déjà oublié."
+          },
+          {
+            "slide_number": 3,
+            "badge": "Le système",
+            "headline": "4 touches en 48 heures.",
+            "subheadline": "Email, enregistrement de la démo, message direct, appel."
+          },
+          {
+            "slide_number": 4,
+            "badge": "Exécution",
+            "headline": "La chronologie.",
+            "subheadline": "H+2 : récapitulatif écrit.\nH+24 : réponse à l'objection.\nH+36 : message au décideur.\nH+48 : appel de closing."
+          },
+          {
+            "slide_number": 5,
+            "badge": "Résultat",
+            "headline": "2 signatures en 24 heures.",
+            "subheadline": "Sur des dossiers dormants. Sans lead supplémentaire."
+          },
+          {
+            "slide_number": 6,
+            "badge": "Application",
+            "headline": "Réglez le closing avant l'acquisition.",
+            "subheadline": "Posez un protocole de relance strict dès cette semaine."
+          }
+        ]
+      },
+      "instagram_carousel": {
+        "theme": "charcoal_minimalist",
+        "aspect_ratio": "4:5",
+        "slides": [
+          {
+            "slide": 1,
+            "text": "18 démos.\n0 signature.\nPourquoi le pipe meurt à H+48."
+          },
+          {
+            "slide": 2,
+            "text": "L'erreur classique.\nRelancer 6 jours après la démo."
+          },
+          {
+            "slide": 3,
+            "text": "Le protocole NextClose.\n4 contacts en 48 heures."
+          },
+          {
+            "slide": 4,
+            "text": "Sur le terrain.\n2 signatures en 24 heures."
+          },
+          {
+            "slide": 5,
+            "text": "Le problème n'est pas le marché.\nC'est l'absence de système."
+          }
+        ]
+      },
+      "instagram_reel": {
+        "target_duration_seconds": 38,
+        "hook_3s": "Closing sous 20 % ? Arrêtez d'acheter du trafic.",
+        "visual_direction": "Face-cam stable, lumière latérale franche, fond sombre. Débit posé, sans musique tapageuse.",
+        "script": [
+          {
+            "timestamp": "00:00-00:04",
+            "audio": "Closing sous 20 % ? Arrêtez de payer pour des leads."
+          },
+          {
+            "timestamp": "00:04-00:14",
+            "audio": "Audit d'un SaaS hier. 18 démos la semaine dernière. Zéro signature. Première relance 6 jours après le call."
+          },
+          {
+            "timestamp": "00:14-00:26",
+            "audio": "Après une démo, l'attention chute vite. Ce n'est pas l'offre. C'est la latence."
+          },
+          {
+            "timestamp": "00:26-00:34",
+            "audio": "On a posé 4 contacts en 48 heures. Deux signatures le lendemain."
+          },
+          {
+            "timestamp": "00:34-00:38",
+            "audio": "Construisez la relance avant d'accélérer l'acquisition."
+          }
+        ]
+      },
+      "instagram_stories": [
+        {
+          "step": 1,
+          "type": "problem_statement",
+          "content": "Audit d'un SaaS hier. 18 démos, 0 signature.\nVotre avis sur la cause ?"
+        },
+        {
+          "step": 2,
+          "type": "proof_reveal",
+          "content": "Délai avant la première relance : 6 jours.\nLe prospect a déjà oublié la démo."
+        },
+        {
+          "step": 3,
+          "type": "system_solution",
+          "content": "Protocole 4 touches en 48 heures.\nRésultat : 2 signatures en 24 heures."
+        },
+        {
+          "step": 4,
+          "type": "interactive_poll",
+          "content": "Votre délai de relance après une démo ?",
+          "options": [
+            "Moins de 24 h",
+            "2 à 4 jours",
+            "Plus de 5 jours",
+            "Pas de process"
+          ]
+        }
+      ]
+    }
+  },
+  "critic_evaluation": {
+    "score": 18,
+    "verdict": "APPROVED",
+    "notes": "Exemple de format uniquement. Chiffres fictifs du blueprint, ne jamais publier."
+  }
+}

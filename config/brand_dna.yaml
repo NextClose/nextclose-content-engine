@@ -1,0 +1,99 @@
+version: "2.4.1"
+# 2.4.1 : ajout des règles déjà actées pour NextClose (offre, aucune promesse, aucun chiffre inventé,
+# mots interdits du site, mot NextClose en Inter Tight). Le reste est le blueprint de Kyllian, inchangé.
+
+brand:
+  name: "NextClose"
+  positioning: "Partenaire d'acquisition B2B haute précision, Setting & Closing externalisé pour SaaS et Agences."
+  offer_rule: "La prospection multicanal externalisée est TOUJOURS incluse. Les commerciaux (setting, closing) viennent en option. Ne jamais présenter un choix « prospection OU conversion »."
+  voice_archetype: "L'Épurateur"
+  tone_traits:
+    - "Chirurgical : chaque mot porte une charge opérationnelle précise."
+    - "Anti-bullshit : rejet formel des théories marketing déconnectées du terrain."
+    - "Orienté levier : focalisé sur le cash collecté, le pipeline réel et les systèmes scalables."
+    - "Froid et mesuré : autorité naturelle sans enthousiasme artificiel ni agressivité commerciale."
+
+target_audiences:
+  primary:
+    role: "Fondateurs et CEOs de SaaS B2B"
+    metrics: "15k€ à 150k€ de MRR"
+    pains:
+      - "Goulot d'étranglement : le fondateur réalise encore les démos et les closings."
+      - "Cycle de vente trop long, manque de relances systématiques."
+      - "Taux de transformation démo -> closing inférieur à 20%."
+  secondary:
+    role: "Dirigeants d'Agences Marketing et de Conseil B2B"
+    metrics: "5 à 25 collaborateurs / 30k€ à 200k€ mensuels"
+    pains:
+      - "Incapacité à stabiliser un flux prédictible de nouveaux rendez-vous de vente."
+      - "Équipes internes inexpérimentées en cold calling et setting multicanal."
+      - "Dépendance critique aux recommandations du réseau personnel."
+
+editorial_pillars:
+  systems_and_pipeline:
+    weight: 0.40
+    description: "Mécaniques précises de prospection, workflows CRM, intégrations tech, architectures de closing."
+  field_truths:
+    weight: 0.30
+    description: "Autopsie des échecs d'acquisition, dénonciation des mythes de l'outbound, réalités de la vente B2B."
+  proof_and_case_studies:
+    weight: 0.20
+    description: "Chiffres réels, captures de conversations fermées, taux de réponse d'infrastructures de prospection."
+  standards_and_philosophy:
+    weight: 0.10
+    description: "Rigueur d'exécution, gouvernance des données de vente, discipline opérationnelle, valeur du temps."
+
+truth_rules:
+  - "Aucun chiffre, client, résultat ou citation inventé. Chaque chiffre vient de la note terrain fournie, sinon on écrit sans chiffre."
+  - "Aucune promesse de résultat (CA, RDV garantis, ROI) au nom de NextClose."
+  - "Aucun nom de client réel sans accord écrit : « un SaaS B2B à 40k€ de MRR », jamais son nom."
+  - "Chiffres réels connus à date : 2 000 appels passés (pas 4 000)."
+
+style_rules:
+  sentence_structure: "Phrases courtes (8 à 14 mots en moyenne). Verbes d'action. Voix active exclusivement."
+  formatting:
+    - "Aération stricte : paragraphes de 1 à 2 phrases maximum."
+    - "Zéro point d'exclamation."
+    - "Chiffres arabes privilégiés aux nombres écrits en toutes lettres (ex: 4 au lieu de quatre)."
+  banned_vocabulary:
+    - "Dans un monde en constante évolution"
+    - "Dans un monde où"
+    - "À l'ère de"
+    - "Il est essentiel de"
+    - "Découvrez comment"
+    - "Révolutionner / Révolutionnaire"
+    - "Game changer"
+    - "Propulser votre business"
+    - "Booster / Boostez vos ventes"
+    - "N'hésitez pas à"
+    - "En conclusion"
+    - "Secret bien gardé"
+    - "Incontournable"
+    - "Solution"
+    - "Sur-mesure / Personnalisé"
+    - "Puissance / Puissant"
+    - "Optimisé"
+    - "Dédié"
+  banned_patterns:
+    - "Multiplication d'emojis en tête de listes (ex: 🚀, 🔥, 💡, 📈, 👉)."
+    - "Questions rhétoriques d'ouverture creuses ('Vous voulez plus de clients ?')."
+    - "Vocabulaire pompeux ou jargonnant non technique ('synergie', 'holistique')."
+    - "Majuscules décoratives au milieu des phrases."
+
+visual_identity:
+  color_palette:
+    charcoal_dark: "#141414"
+    deep_black: "#0A0A0A"
+    soft_cream: "#F5F3EE"
+    matte_gold: "#C5A059"
+    slate_border: "#262626"
+  typography:
+    wordmark: "NextClose en Inter Tight 600, letter-spacing -0.03em, sans symbole (le logo X a été retiré)"
+    headline_font: "Inter, sans-serif"
+    body_font: "Inter, sans-serif"
+    weight_heavy: 700
+    weight_light: 400
+  aesthetic:
+    background: "Fond uni charbon sombre avec grain subtil (3% d'opacité)."
+    contrast: "Texte blanc crème haute lisibilité, mise en exergue en or mat."
+    layout: "Minimalisme brutaliste, large espace négatif (padding minimal 64px)."

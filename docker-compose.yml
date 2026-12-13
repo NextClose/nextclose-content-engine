@@ -1,0 +1,12 @@
+services:
+  agent-engine:
+    build: .
+    container_name: nextclose_content_agent
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    env_file: .env
+    volumes:
+      - ./config:/app/config
+      - ./prompts:/app/prompts
+      - ./storage:/app/storage
